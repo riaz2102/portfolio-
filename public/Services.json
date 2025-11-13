@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "icon": "FaLaptopCode",
+    "title": "Frontend Development",
+    "description": "Modern and responsive websites using React, Next.js, and Tailwind CSS."
+  },
+  {
+    "id": 2,
+    "icon": "FaServer",
+    "title": "Backend Development",
+    "description": "Building robust backend systems with Node.js, Express, and databases."
+  },
+  {
+    "id": 3,
+    "icon": "FaPaintBrush",
+    "title": "UI/UX Design",
+    "description": "Designing beautiful and user-friendly interfaces for web applications."
+  },
+  {
+    "id": 4,
+    "icon": "FaRocket",
+    "title": "Deployment & Hosting",
+    "description": "Deploying projects on platforms like Vercel, Netlify, or Heroku seamlessly."
+  }
+]
