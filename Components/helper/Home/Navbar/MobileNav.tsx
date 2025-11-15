@@ -12,8 +12,8 @@ const MobileNav = ({closeNav,showNav}:props) => {
   const navopen = showNav ? "translate-x-0" : "translate-x-[100%]";
   return (
     <div>
-      <div className={`fixed inset-0 ${navopen} transform transition-all right-0 duration-500 Z-[10002] bg-black opacity-70 w-full h-screen`}>
-        <div className={`text-white ${navopen} fixed justify-center flex flex-col h-full transform transition-all duration-500 delay-300 w-[80%] sm:w-[60%] bg-cyan-700 space-y-6 Z-[100050] right-0`}>
+      <div className={`fixed inset-0 ${navopen} transform transition-all right-0 duration-500 z-[10000] bg-black opacity-70 w-full h-screen`}>
+        <div className={`text-white ${navopen} fixed justify-center flex flex-col h-full transform transition-all duration-500 delay-300 w-[80%] sm:w-[60%] bg-[#575A59] space-y-6 z-[100050] right-0`}>
           {Navlinks.map((link) => {
 
             return (

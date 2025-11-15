@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${font.className} antialiased bg-[#29295f]`}
+        className={`${font.className} antialiased bg-[#6d7473]`}
       > <Responsive></Responsive>
         {children}
         <Footer/>
